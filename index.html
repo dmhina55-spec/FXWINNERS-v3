@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>FXWINNERS — Consistency to Profitability</title>
+  <meta name="description" content="FXWINNERS trading study platform featuring live charts, TradingView drawing tools, Historical Bar Replay, Backtest Tracker, Saved Chart Layouts, and the DATE Academy.">
+  <link rel="icon" type="image/png" href="assets/fxwinners-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/motion-graphics.css">
+</head>
+<body>
+  <div class="scroll-laser" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand-mark" href="#home" aria-label="FXWINNERS Home">
+      <div class="brand-wordmark">
+        <span><span class="fx">FX</span><span class="win">WINNERS</span></span>
+        <span class="brand-sub">CONSISTENCY TO PROFITABILITY</span>
+      </div>
+    </a>
+
+    <nav class="nav-group" aria-label="Primary Navigation">
+      <button type="button" class="nav on" data-p="home">Home</button>
+      <button type="button" class="nav" data-p="charts">Live Charts</button>
+      <button type="button" class="nav" data-p="academy">DATE Academy</button>
+      <button type="button" class="nav" data-p="setup">Cloud &amp; Data</button>
+      <span class="cloud-chip" id="hdr-cloud"><span class="dot"></span><span id="hdr-cloud-txt">Local Mode</span></span>
+      <a class="btn btn-cta-pro" href="pro.html" style="min-height:40px;padding:8px 16px;">Open Terminal →</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+
+    <!-- ==================== PAGE 1: HOMEPAGE — SCROLLABLE FEATURE TOUR ==================== -->
+    <section class="page on" id="home">
+
+      <!-- A. HERO (No blurry hero image — Premium 3D Bold Italic Rotating Logo!) -->
+      <div class="hero-stage">
+        <div class="hero-copy in-view" data-reveal="left">
+          <div class="eyebrow">FXWINNERS · Trading Study Platform</div>
+          <h1>
+            Trade with <span class="neon-accent">Structure</span>.<br>
+            Build Real <span class="neon-accent">Consistency</span>.
+          </h1>
+          <p class="hero-lead">
+            One focused trading workspace for live charts, drawing tools, historical bar replay, backtesting, saved layouts, and the DATE Strategy.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-cta-pro" href="pro.html">Open Terminal</a>
+            <button type="button" class="btn-outline-neon" data-go-page="academy">Learn DATE</button>
+          </div>
+        </div>
+
+        <!-- Premium 3D Bold Italic Rotating & Orbital FXWINNERS Logo -->
+        <div class="fx3d-stage in-view" aria-label="FXWINNERS 3D animated logo">
+          <div class="fx3d-halo" aria-hidden="true"></div>
+          <div class="fx3d-orbit fx3d-orbit-a" aria-hidden="true"><span class="fx3d-orbit-dot"></span></div>
+          <div class="fx3d-orbit fx3d-orbit-b" aria-hidden="true"><span class="fx3d-orbit-dot"></span></div>
+          <div class="fx3d-spinner" role="img" aria-label="FXWINNERS — Consistency to Profitability">
+            <div class="fx3d-wordmark">
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-layer" aria-hidden="true">FXWINNERS</span>
+              <span class="fx3d-front"><span class="fx-split">FX</span>WINNERS</span>
+            </div>
+            <div class="fx3d-tagline">CONSISTENCY TO PROFITABILITY</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lightning-divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"/></svg>
+      </div>
+
+      <!-- B. FEATURE TOUR — FULL-WIDTH CLICKABLE SECTIONS -->
+      <section class="tour-section" aria-label="Platform Feature Tour">
+        <div class="tour-header" data-reveal="pop">
+          <div class="eyebrow">Explore FXWINNERS</div>
+          <h2 style="margin-top:8px;">Every Tool Built for Focused Execution</h2>
+          <p>Select any card below to jump straight into that workspace.</p>
+        </div>
+
+        <!-- 1. TradingView Drawing Tools -->
+        <a class="tour-card" id="drawing-tools" href="#drawing-tools" data-action="open-drawing-tools" data-reveal="left">
+          <div class="tour-copy">
+            <div class="eyebrow">01 · Analysis</div>
+            <h3>TradingView Drawing Tools</h3>
+            <p>Mark trendlines, channels, Fibonacci levels, support &amp; resistance zones, and trade setups. Star your favourites into a floating toolbar that stays accessible in fullscreen mode.</p>
+            <span class="btn btn-cta-pro" style="min-height:42px;padding:9px 18px;font-size:13px;">Open Drawing Toolbar →</span>
+          </div>
+          <div class="tour-preview" aria-hidden="true">
+            <svg viewBox="0 0 320 140">
+              <line x1="18" y1="115" x2="302" y2="115" stroke="rgba(0,191,255,0.18)" stroke-width="1"/>
+              <line x1="18" y1="70" x2="302" y2="70" stroke="rgba(0,191,255,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+              <line x1="18" y1="28" x2="302" y2="28" stroke="rgba(0,191,255,0.18)" stroke-width="1"/>
+              <rect x="44" y="42" width="232" height="32" fill="rgba(0,191,255,0.11)" stroke="#00BFFF" stroke-width="1.2"/>
+              <line x1="36" y1="108" x2="284" y2="24" stroke="#4DD9FF" stroke-width="2"/>
+              <circle cx="36" cy="108" r="4" fill="#000" stroke="#4DD9FF" stroke-width="2"/>
+              <circle cx="284" cy="24" r="4" fill="#000" stroke="#4DD9FF" stroke-width="2"/>
+              <rect x="190" y="34" width="70" height="28" fill="rgba(34,211,166,0.22)" stroke="#22d3a6" stroke-width="1.2"/>
+              <rect x="190" y="62" width="70" height="16" fill="rgba(255,84,80,0.22)" stroke="#ff5450" stroke-width="1.2"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 2. Bar Replay -->
+        <a class="tour-card reverse" id="replay" href="pro.html#replay" data-action="open-replay" data-reveal="right">
+          <div class="tour-copy">
+            <div class="eyebrow warn">02 · Practice</div>
+            <h3>Bar Replay</h3>
+            <p>Choose any starting candle on historical data, step forward or cut further back, and rehearse price action at 1x, 2x, 3x, 5x, 7x, or 10x playback speed.</p>
+            <span class="btn btn-outline-neon" style="min-height:42px;padding:9px 18px;font-size:13px;">Launch Bar Replay →</span>
+          </div>
+          <div class="tour-preview" aria-hidden="true">
+            <svg viewBox="0 0 320 140">
+              <rect x="34" y="68" width="12" height="34" fill="#22d3a6"/>
+              <line x1="40" y1="58" x2="40" y2="112" stroke="#22d3a6" stroke-width="2"/>
+              <rect x="60" y="54" width="12" height="28" fill="#22d3a6"/>
+              <line x1="66" y1="46" x2="66" y2="90" stroke="#22d3a6" stroke-width="2"/>
+              <rect x="86" y="60" width="12" height="26" fill="#ff5450"/>
+              <line x1="92" y1="50" x2="92" y2="98" stroke="#ff5450" stroke-width="2"/>
+              <rect x="112" y="40" width="12" height="38" fill="#22d3a6"/>
+              <line x1="118" y1="30" x2="118" y2="86" stroke="#22d3a6" stroke-width="2"/>
+              <rect x="138" y="34" width="12" height="24" fill="#22d3a6"/>
+              <line x1="144" y1="22" x2="144" y2="70" stroke="#22d3a6" stroke-width="2"/>
+              <rect x="166" y="10" width="144" height="90" fill="rgba(0,191,255,0.08)"/>
+              <line x1="166" y1="10" x2="166" y2="100" stroke="#00BFFF" stroke-width="2"/>
+              <rect x="26" y="108" width="268" height="24" rx="12" fill="#041020" stroke="#00BFFF" stroke-width="1"/>
+              <text x="160" y="124" text-anchor="middle" fill="#4DD9FF" font-size="10" font-family="JetBrains Mono, monospace">PLAY · 1x 2x 3x 5x 7x 10x</text>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 3. Backtest Tracker -->
+        <a class="tour-card" id="backtest" href="pro.html#backtest" data-action="open-backtest" data-reveal="left">
+          <div class="tour-copy">
+            <div class="eyebrow">03 · Performance</div>
+            <h3>Backtest Tracker</h3>
+            <p>Review paper trades with equity curve, winrate, profit factor, expectancy, drawdown, ROI, risk-to-reward tracking, and CSV export inside the terminal.</p>
+            <span class="btn btn-cta-pro" style="min-height:42px;padding:9px 18px;font-size:13px;">Open Backtest Tracker →</span>
+          </div>
+          <div class="tour-preview" aria-hidden="true">
+            <svg viewBox="0 0 320 140">
+              <line x1="20" y1="104" x2="300" y2="104" stroke="rgba(245,185,66,0.45)" stroke-width="1.2" stroke-dasharray="4 4"/>
+              <path d="M20 104 L68 92 L110 98 L156 68 L206 76 L252 40 L300 22 L300 120 L20 120 Z" fill="rgba(34,211,166,0.16)"/>
+              <polyline points="20,104 68,92 110,98 156,68 206,76 252,40 300,22" fill="none" stroke="#22d3a6" stroke-width="2.5"/>
+              <circle cx="300" cy="22" r="4.5" fill="#22d3a6"/>
+              <text x="24" y="24" fill="#CFEFFF" font-size="11" font-family="JetBrains Mono, monospace">EQUITY CURVE · WINRATE · RRR</text>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 4. FXWINNERS Academy -->
+        <a class="tour-card reverse" id="academy-tour" href="#academy" data-action="open-academy" data-reveal="right">
+          <div class="tour-copy">
+            <div class="eyebrow">04 · Curriculum</div>
+            <h3>FXWINNERS Academy</h3>
+            <p>Learn the complete DATE Strategy step by step with animated Buy &amp; Sell setups, CHOCH, BOS, SHIFT, POC Break, Fibonacci rules, rulebook, and mastery quiz.</p>
+            <span class="btn btn-outline-neon" style="min-height:42px;padding:9px 18px;font-size:13px;">Enter DATE Academy →</span>
+          </div>
+          <div class="tour-preview" aria-hidden="true">
+            <svg viewBox="0 0 320 140">
+              <polyline points="24,108 62,76 92,90 142,46 178,62 214,32 254,74 294,18" fill="none" stroke="#00BFFF" stroke-width="2.2"/>
+              <line x1="62" y1="76" x2="112" y2="76" stroke="#4DD9FF" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <line x1="142" y1="46" x2="196" y2="46" stroke="#22d3a6" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <line x1="214" y1="32" x2="278" y2="32" stroke="#f5b942" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <text x="64" y="68" fill="#4DD9FF" font-size="9.5" font-family="JetBrains Mono, monospace">CHOCH</text>
+              <text x="148" y="39" fill="#22d3a6" font-size="9.5" font-family="JetBrains Mono, monospace">BOS</text>
+              <text x="220" y="25" fill="#f5b942" font-size="9.5" font-family="JetBrains Mono, monospace">1.47 TP</text>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 5. Saved Layouts -->
+        <a class="tour-card" id="layouts" href="#layouts" data-action="open-layouts" data-reveal="left">
+          <div class="tour-copy">
+            <div class="eyebrow">05 · Persistence</div>
+            <h3>Layouts</h3>
+            <p>Save, rename, duplicate, update, and switch between named chart layouts stored directly in your browser — keeping pairs, timeframes, drawings, Fibonacci levels, zones, and favourite tools.</p>
+            <span class="btn btn-cta-pro" style="min-height:42px;padding:9px 18px;font-size:13px;">Open Saved Layouts →</span>
+          </div>
+          <div class="tour-preview" aria-hidden="true">
+            <svg viewBox="0 0 320 140">
+              <rect x="24" y="18" width="128" height="48" rx="8" fill="#041020" stroke="#00BFFF" stroke-width="1.5"/>
+              <rect x="168" y="18" width="128" height="48" rx="8" fill="#041020" stroke="rgba(0,191,255,0.45)" stroke-width="1.2"/>
+              <rect x="24" y="76" width="272" height="46" rx="8" fill="#041020" stroke="rgba(77,217,255,0.45)" stroke-width="1.2"/>
+              <text x="40" y="47" fill="#4DD9FF" font-size="11" font-family="JetBrains Mono, monospace">EURUSD · H1</text>
+              <text x="184" y="47" fill="#CFEFFF" font-size="11" font-family="JetBrains Mono, monospace">GOLD · M15</text>
+              <text x="40" y="104" fill="#CFEFFF" font-size="11" font-family="JetBrains Mono, monospace">SAVED LOCALLY · INDEXEDDB</text>
+            </svg>
+          </div>
+        </a>
+      </section>
+
+      <div class="lightning-divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"/></svg>
+      </div>
+
+      <!-- C. BOOKS SECTION — THE PROCESS -->
+      <section id="books" aria-label="Upcoming Book" data-reveal="pop">
+        <div class="book-showcase">
+          <div class="book-cover-wrap">
+            <img class="book-cover-img" src="assets/the-process-cover.png" alt="THE PROCESS book cover by David John Mhina">
+          </div>
+          <div>
+            <span class="coming-soon-badge">● Coming Soon</span>
+            <h2 style="margin-top:14px;font-size:clamp(30px,4vw,46px);">THE PROCESS</h2>
+            <div class="book-author">Author: David John Mhina</div>
+            <p class="msg" style="margin:14px 0 0;max-width:540px;line-height:1.65;font-size:15.5px;">
+              Learn how to become a profitable trader based on transformational truth and principles of wisdom from the Word of God.
+            </p>
+            <div class="book-meta-row">
+              <span class="eyebrow" style="color:var(--fx-text-muted);">“Who you become, determines what you get”</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="lightning-divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"/></svg>
+      </div>
+
+      <!-- D. CLOSING SECTION -->
+      <section class="closing-cta" data-reveal="pop">
+        <div class="eyebrow">Start Now</div>
+        <h2>Open Pro Charts or Master the DATE Rules</h2>
+        <p>Jump straight into the unified charting workspace or study the complete DATE Strategy inside FXWINNERS Academy.</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-cta-pro" href="pro.html">Open Pro Charts</a>
+          <button type="button" class="btn-outline-neon" data-go-page="academy">Master the DATE Rules</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 2: LIVE CHARTS (PRESERVED ENGINE + UNIFIED TOOLS & LAYOUTS) ==================== -->
+    <section class="page" id="charts">
+      <div class="live-charts-header">
+        <div class="row">
+          <select id="source" aria-label="Chart source">
+            <option value="tv">TradingView chart (OANDA prices)</option>
+            <option value="api">OANDA / Live API (Lightweight Charts)</option>
+          </select>
+          <select id="tf" aria-label="Timeframe">
+            <option value="M1">1m</option><option value="M5">5m</option><option value="M15" selected>15m</option><option value="M30">30m</option>
+            <option value="H1">1H</option><option value="H4">4H</option><option value="D">1D</option><option value="W">1W</option>
+          </select>
+          <button type="button" id="live-layouts-btn">Saved Layouts</button>
+          <button type="button" id="live-full-btn">Fullscreen</button>
+          <span class="msg" id="status" aria-live="polite"></span>
+        </div>
+        <a class="btn btn-cta-pro" href="pro.html" style="min-height:38px;padding:7px 14px;font-size:12.5px;">Open in Pro Chart →</a>
+      </div>
+
+      <div class="chart-layout no-anim-chart">
+        <div id="list" aria-label="Symbols"></div>
+
+        <!-- Fullscreen target keeps floating favourites toolbar & drawing dock accessible! -->
+        <div class="live-chart-shell" id="live-chart-shell">
+          <aside id="live-dock" aria-label="Live Chart Drawing Toolbar"></aside>
+          <div class="live-chart-stage">
+            <div id="live-fav-bar" role="toolbar" aria-label="Favourite drawing tools"></div>
+            <div id="chart" class="no-anim-chart"></div>
+            <canvas id="live-draw-ov"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: DATE ACADEMY (IMAGE RETAINED + NEON-BLUE STYLING) ==================== -->
+    <section class="page" id="academy">
+      <div style="padding-top:20px;" data-reveal>
+        <div class="eyebrow">FXWINNERS Signature Curriculum</div>
+        <h2 style="margin-top:6px;">The DATE System — Interactive 15-Bar Looping Academy</h2>
+        <p class="msg" style="max-width:780px; margin-top:6px;">
+          Direction · Area of Interest · Tradeable Area · Entry. Every break (<strong>CHOCH, BOS 1, BOS 2, BOS 3, SHIFT, 1st cBOS &amp; POC BREAK</strong>) is highlighted with horizontal break lines and <strong>15 candle bars on each side</strong>. Auto-loops smoothly between Buy &amp; Sell setups.
+        </p>
+      </div>
+
+      <div class="academy-top-grid">
+        <!-- RETAINED ACADEMY IMAGE: Discipline Mountain Sunrise -->
+        <aside class="discipline-stage" data-reveal="left">
+          <img class="discipline-img" src="assets/discipline-academy.jpeg" alt="Discipline will take you where motivation can't mountain sunrise">
+          <div class="discipline-rays" aria-hidden="true"></div>
+          <div class="discipline-sun-glow" aria-hidden="true"></div>
+          <div class="discipline-mist" aria-hidden="true"></div>
+          <canvas class="fx-particles" id="discipline-particles" aria-hidden="true"></canvas>
+          <div class="discipline-caption">
+            <span>DATE MINDSET</span>
+            <span>● DISCIPLINE</span>
+          </div>
+        </aside>
+
+        <!-- DATE Strategy Canvas & Controls (Logic 100% preserved!) -->
+        <div class="card" style="margin-bottom:0;" data-reveal="right">
+          <div class="row" style="justify-content:space-between; margin-bottom:10px;">
+            <div class="row">
+              <button type="button" id="bull" class="on">▲ Buy Setup</button>
+              <button type="button" id="bear">▼ Sell Setup</button>
+              <select id="scen" aria-label="Scenario">
+                <option value="1">Scenario 1: Shift after 2nd BOS</option>
+                <option value="2">Scenario 2: Shift after 3rd BOS</option>
+              </select>
+            </div>
+            <span class="academy-badge bull" id="setup-badge">BUY SETUP LOOP</span>
+          </div>
+
+          <div class="stages" id="stages"></div>
+
+          <canvas id="cv" role="img" aria-label="Animated DATE Strategy candle chart with horizontal break lines and 15 bars each side."></canvas>
+
+          <div class="row" style="margin-top:10px; justify-content:space-between;">
+            <div class="row">
+              <button type="button" id="play" class="on">Pause</button>
+              <button type="button" id="prev">← Step</button>
+              <button type="button" id="next">Step →</button>
+              <button type="button" id="restart">Restart</button>
+              <button type="button" id="autoloop" class="on">Loop Buy↔Sell: ON</button>
+              <button type="button" id="cam">Camera: Full Chart</button>
+            </div>
+            <label class="msg">Speed
+              <select id="speed">
+                <option value="280">Slow</option>
+                <option value="140" selected>Normal</option>
+                <option value="60">Fast</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="academy-explain" id="explain" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="setup-grid" style="margin-top:18px;">
+        <div class="card" data-reveal="left">
+          <div class="eyebrow">Reference</div>
+          <h3 style="margin:6px 0 4px;">Official DATE Rulebook</h3>
+          <table class="rule-table" id="rules"></table>
+        </div>
+        <div class="card" data-reveal="right">
+          <div class="eyebrow warn">Check Mastery</div>
+          <h3 style="margin:6px 0 10px;">Pop Quiz</h3>
+          <div id="quiz"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: CLOUD & DATA SETUP (Twelve Data removed!) ==================== -->
+    <section class="page" id="setup">
+      <div style="padding-top:20px;">
+        <div class="eyebrow">Database &amp; Market Feeds</div>
+        <h2 style="margin-top:6px;">Cloud Sync &amp; OANDA API Connections</h2>
+      </div>
+      <div class="setup-grid">
+        <div class="card">
+          <h3>Supabase Cloud Database</h3>
+          <p class="msg" style="margin:6px 0 12px;">
+            Optional cloud sync for account data. Paste only your public <strong>anon / publishable</strong> key — never paste a <code>service_role</code> key. Saved chart layouts work offline via IndexedDB with no login required.
+          </p>
+          <div class="row" style="margin-bottom:8px;">
+            <input id="sburl" placeholder="Supabase project URL" aria-label="Supabase URL">
+          </div>
+          <div class="row" style="margin-bottom:8px;">
+            <input id="sbkey" type="password" placeholder="Supabase anon / publishable key" aria-label="Supabase anon key">
+          </div>
+          <div class="row" style="margin-bottom:8px;">
+            <input id="sbmail" type="email" placeholder="Email" aria-label="Email">
+            <input id="sbpass" type="password" placeholder="Password" aria-label="Password">
+          </div>
+          <div class="row">
+            <button type="button" id="sbin" class="on">Sign In</button>
+            <button type="button" id="sbup">Create Account</button>
+            <button type="button" id="sbout">Sign Out</button>
+            <button type="button" id="sbsave" class="btn-ghost">Save URL/Key</button>
+          </div>
+          <p class="msg" id="sbmsg" aria-live="polite" style="margin-top:10px;"></p>
+        </div>
+
+        <div class="card">
+          <h3>OANDA API Feed</h3>
+          <p class="msg" style="margin:6px 0 12px;">Your OANDA token stays strictly in your browser storage. Use a <strong>practice</strong> token to load Forex, Metals, Oil, and Index candles in both Live Chart and Pro Chart.</p>
+          <div class="row" style="margin-bottom:8px;">
+            <select id="env" aria-label="Account type">
+              <option value="https://api-fxpractice.oanda.com">Practice</option>
+              <option value="https://api-fxtrade.oanda.com">Live</option>
+            </select>
+            <input id="token" type="password" placeholder="OANDA API token" autocomplete="off">
+          </div>
+          <div class="row" style="margin-bottom:8px;">
+            <input id="proxy" placeholder="Optional Cloudflare Proxy URL (oanda-proxy-worker.js)">
+          </div>
+          <div class="row">
+            <button type="button" id="save" class="on">Save &amp; Connect OANDA</button>
+            <button type="button" id="forget">Forget Token</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Home Button on every screen -->
+  <button type="button" class="sticky-home-btn" id="sticky-home" aria-label="Go to Home">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+    <span>Home</span>
+  </button>
+
+  <footer class="site-footer">
+    <strong>FXWINNERS</strong> — Consistency to Profitability. Education &amp; simulation only; not financial advice. Paper trading excludes spread/commission and does not guarantee live performance.
+  </footer>
+
+  <script src="https://s3.tradingview.com/tv.js"></script>
+  <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/tv-tools.js"></script>
+  <script src="js/layouts-store.js"></script>
+  <script src="js/chart-engine.js"></script>
+  <script src="js/motion-engine.js"></script>
+  <script src="js/date-academy.js"></script>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const E = window.FXWChartEngine;
+    const T = window.FXWTools;
+    const L = window.FXWLayouts;
+
+    const store = {
+      get(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+      del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+    };
+
+    /* ---------- Navigation + Scroll Restoration on Back ---------- */
+    let chartsLoadedOnce = false;
+    const savedScrolls = new Map();
+    let currentPage = 'home';
+
+    function showPage(p, opts = {}) {
+      if (currentPage !== p) savedScrolls.set(currentPage, window.scrollY || 0);
+      currentPage = p;
+      document.querySelectorAll('.page').forEach((x) => x.classList.toggle('on', x.id === p));
+      document.querySelectorAll('.nav').forEach((x) => x.classList.toggle('on', x.dataset.p === p));
+
+      if (!opts.skipHash) {
+        const nextHash = '#' + p;
+        if (location.hash !== nextHash) history.pushState({ page: p, scrollY: savedScrolls.get(p) || 0 }, '', nextHash);
+      }
+
+      if (opts.restoreScroll && savedScrolls.has(p)) {
+        requestAnimationFrame(() => window.scrollTo({ top: savedScrolls.get(p), behavior: 'instant' }));
+      } else if (!opts.keepScroll) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      if (p === 'charts' && !chartsLoadedOnce) { chartsLoadedOnce = true; loadLiveChart(); }
+      if (p === 'academy') { window.FXWAcademy?.activate(); } else { window.FXWAcademy?.pause(); }
+      setTimeout(() => window.__fxwRefreshReveals?.(), 60);
+    }
+    window.showPage = showPage;
+
+    document.querySelectorAll('.nav').forEach((b) => (b.onclick = () => showPage(b.dataset.p)));
+    document.querySelectorAll('[data-go-page]').forEach((b) => (b.onclick = () => showPage(b.dataset.goPage)));
+    $('sticky-home').onclick = () => {
+      if (currentPage === 'home') window.scrollTo({ top: 0, behavior: 'smooth' });
+      else showPage('home', { restoreScroll: true });
+    };
+
+    // Wire clickable feature cards on homepage
+    document.querySelectorAll('[data-action]').forEach((card) => {
+      card.addEventListener('click', (e) => {
+        const act = card.dataset.action;
+        if (act === 'open-drawing-tools') {
+          e.preventDefault();
+          showPage('charts');
+          if ($('source').value === 'tv' && !store.get('token')) {
+            // Switch to BTC live Lightweight Charts so custom drawing tools are immediately usable
+            curSym = 'BITCOIN';
+            $('source').value = 'api';
+            highlightSymBtn();
+          }
+          chartsLoadedOnce = true;
+          loadLiveChart();
+          setStatus('Drawing toolbar ready — click any tool on the left or floating favourites bar.');
+        } else if (act === 'open-academy') {
+          e.preventDefault();
+          showPage('academy');
+        } else if (act === 'open-layouts') {
+          e.preventDefault();
+          history.pushState({ modal: 'layouts' }, '', '#layouts');
+          openLiveLayoutsModal();
+        }
+        // open-replay and open-backtest navigate cleanly via href="pro.html#..."
+      });
+    });
+
+    /* ---------- LIVE CHARTS (Preserved TV Widget + OANDA/Binance Lightweight Charts + Unified Tools & Layouts!) ---------- */
+    const symListEl = $('list');
+    let curSym = 'EURUSD';
+    let lw = null, series = null, timer = null, run = 0;
+    let liveBars = [], liveTool = 'cursor', liveFavs = ['cursor', 'trend', 'hline', 'rect', 'fib', 'long_pos', 'text', 'erase'];
+    let liveDrawings = {};
+    try { liveDrawings = JSON.parse(store.get('fxw_live_draws_v3') || '{}'); } catch (e) {}
+    let liveTemp = null, liveDrag = null, liveRO = null;
+
+    const groups = {};
+    Object.entries(E.SYMBOLS).forEach(([k, meta]) => {
+      (groups[meta.group] = groups[meta.group] || []).push(k);
+    });
+
+    function highlightSymBtn() {
+      document.querySelectorAll('#list button').forEach((b) => b.classList.toggle('on', b.dataset.sym === curSym));
+    }
+
+    Object.entries(groups).forEach(([grp, keys]) => {
+      const s = document.createElement('small'); s.textContent = grp; symListEl.append(s);
+      keys.forEach((k) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = k; b.dataset.sym = k;
+        if (k === curSym) b.className = 'on';
+        b.onclick = () => { curSym = k; highlightSymBtn(); loadLiveChart(); };
+        symListEl.append(b);
+      });
+    });
+
+    function setStatus(t, bad) {
+      $('status').textContent = t;
+      $('status').className = 'msg' + (bad ? ' err' : '');
+    }
+
+    function clearLiveChart() {
+      run++; clearTimeout(timer);
+      if (liveRO) { liveRO.disconnect(); liveRO = null; }
+      if (lw) { try { lw.remove(); } catch (e) {} lw = null; series = null; }
+      $('chart').innerHTML = '';
+      liveBars = [];
+      clearOverlay();
+    }
+
+    function clearOverlay() {
+      const cv = $('live-draw-ov');
+      if (!cv) return;
+      const g = cv.getContext('2d');
+      g.clearRect(0, 0, cv.width, cv.height);
+    }
+
+    function renderLiveToolsUI() {
+      const apiOn = $('source').value === 'api';
+      $('live-dock').classList.toggle('on', apiOn);
+      $('live-fav-bar').classList.toggle('on', apiOn);
+      $('live-draw-ov').classList.toggle('interactive', apiOn && liveTool !== 'cursor' && liveTool !== 'dot');
+
+      const dock = $('live-dock'); dock.innerHTML = '';
+      ['cursor', 'trend', 'hline', 'rect', 'fib', 'long_pos', 'short_pos', 'brush', 'text', 'erase'].forEach((id) => {
+        const spec = T.ALL_TOOLS[id];
+        const b = document.createElement('button'); b.type = 'button';
+        b.className = 'ld-btn' + (liveTool === id ? ' on' : '');
+        b.title = spec.name; b.setAttribute('aria-label', spec.name);
+        b.innerHTML = T.svgIcon(id);
+        b.onclick = () => { liveTool = id; renderLiveToolsUI(); };
+        dock.append(b);
+      });
+
+      const fav = $('live-fav-bar'); fav.innerHTML = '';
+      liveFavs.forEach((id) => {
+        const spec = T.ALL_TOOLS[id]; if (!spec) return;
+        const b = document.createElement('button'); b.type = 'button';
+        b.className = liveTool === id ? 'on' : '';
+        b.title = spec.name; b.setAttribute('aria-label', spec.name);
+        b.innerHTML = T.svgIcon(id);
+        b.onclick = () => { liveTool = id; renderLiveToolsUI(); };
+        fav.append(b);
+      });
+    }
+
+    function drawLiveOverlay() {
+      const cv = $('live-draw-ov');
+      if (!cv || !lw || !series || !liveBars.length) return;
+      const W = cv.clientWidth, H = cv.clientHeight;
+      if (!W || !H) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) {
+        cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      }
+      const g = cv.getContext('2d');
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      g.clearRect(0, 0, W, H);
+      const tfSec = E.TF[$('tf').value].sec;
+      const m = E.createMapper(lw, series, liveBars, tfSec, W, H);
+      if (!m) return;
+      const dec = E.SYMBOLS[curSym].dec;
+      g.save();
+      g.beginPath(); g.rect(0, 0, m.pw, m.ph); g.clip();
+      (liveDrawings[curSym] || []).forEach((d) => T.drawShape(g, d, m, dec, m.pw, m.ph));
+      if (liveTemp) T.drawShape(g, liveTemp, m, dec, m.pw, m.ph, true);
+      g.restore();
+    }
+
+    // Bind Live Chart overlay pointer events
+    (function bindLiveOverlay() {
+      const cv = $('live-draw-ov');
+      const xy = (e) => { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+      cv.addEventListener('pointerdown', (e) => {
+        if (!lw || !series || !liveBars.length) return;
+        const q = xy(e);
+        const m = E.createMapper(lw, series, liveBars, E.TF[$('tf').value].sec, cv.clientWidth, cv.clientHeight);
+        if (!m) return;
+        if (liveTool === 'erase') {
+          const list = liveDrawings[curSym] || [];
+          const hit = T.hitTest(list, m, q.x, q.y);
+          if (hit >= 0) { list.splice(hit, 1); store.set('fxw_live_draws_v3', JSON.stringify(liveDrawings)); drawLiveOverlay(); }
+          return;
+        }
+        if (liveTool === 'cursor' || liveTool === 'dot') return;
+        const pt = { t: m.T(m.I(q.x)), p: m.V(q.y) };
+        let text;
+        if (['text', 'note'].includes(liveTool)) { text = prompt('Enter label text:', 'Key Level'); if (text === null) return; }
+        liveTemp = { id: 'ld_' + Date.now(), k: liveTool, a: pt, b: pt, text, col: '#00BFFF', w: 1.7, pts: T.ALL_TOOLS[liveTool]?.freehand ? [pt] : undefined };
+        liveDrag = { freehand: Boolean(T.ALL_TOOLS[liveTool]?.freehand) };
+        try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+        drawLiveOverlay();
+      });
+      cv.addEventListener('pointermove', (e) => {
+        if (!liveDrag || !liveTemp || !lw || !series) return;
+        const q = xy(e);
+        const m = E.createMapper(lw, series, liveBars, E.TF[$('tf').value].sec, cv.clientWidth, cv.clientHeight);
+        if (!m) return;
+        const pt = { t: m.T(m.I(q.x)), p: m.V(q.y) };
+        if (liveDrag.freehand) liveTemp.pts.push(pt);
+        liveTemp.b = pt;
+        drawLiveOverlay();
+      });
+      cv.addEventListener('pointerup', () => {
+        if (liveDrag && liveTemp) {
+          (liveDrawings[curSym] = liveDrawings[curSym] || []).push(liveTemp);
+          store.set('fxw_live_draws_v3', JSON.stringify(liveDrawings));
+          liveTemp = null; liveTool = 'cursor'; renderLiveToolsUI(); drawLiveOverlay();
+        }
+        liveDrag = null;
+      });
+    })();
+
+    function loadLiveChart() {
+      clearLiveChart();
+      renderLiveToolsUI();
+      if ($('source').value === 'tv') {
+        try {
+          E.mountTradingView($('chart'), curSym, $('tf').value, { containerId: 'tvbox' });
+          setStatus(E.SYMBOLS[curSym].oanda ? 'TradingView chart (OANDA prices)' : 'DXY from Capital.com feed.');
+        } catch (e) { setStatus(e.message, true); }
+        return;
+      }
+      loadLiveAPI(run);
+    }
+
+    async function loadLiveAPI(id) {
+      setStatus('Loading candles...');
+      try {
+        const data = await E.fetchCandles(curSym, $('tf').value, { count: 1000, source: 'lw' });
+        if (id !== run) return;
+        const created = E.createLWChart($('chart'), E.SYMBOLS[curSym].dec, { bg: '#000000' });
+        lw = created.chart; series = created.series;
+        liveBars = data;
+        series.setData(data);
+        lw.timeScale().subscribeVisibleLogicalRangeChange(drawLiveOverlay);
+        liveRO = new ResizeObserver(drawLiveOverlay);
+        liveRO.observe($('chart'));
+        drawLiveOverlay();
+        const prov = E.resolveProvider(curSym, 'lw');
+        setStatus(`${curSym} ${prov === 'oanda' ? 'OANDA live mid price' : 'Binance live'} (UTC+3)`);
+        pollLiveAPI(id);
+      } catch (e) {
+        if (id === run) setStatus(e.message, true);
+      }
+    }
+
+    function pollLiveAPI(id) {
+      timer = setTimeout(async () => {
+        if (id !== run) return;
+        try {
+          const d = await E.fetchCandles(curSym, $('tf').value, { count: 2, source: 'lw' });
+          if (id !== run) return;
+          liveBars = E.mergeBars(liveBars, d);
+          d.forEach((c) => series.update(c));
+          drawLiveOverlay();
+          setStatus(curSym + ' updated ' + new Date().toLocaleTimeString());
+        } catch (e) {
+          setStatus('Retrying... ' + e.message, true);
+        }
+        pollLiveAPI(id);
+      }, 3000);
+    }
+
+    $('source').onchange = $('tf').onchange = loadLiveChart;
+    $('live-full-btn').onclick = () => {
+      const sh = $('live-chart-shell');
+      if (document.fullscreenElement) return document.exitFullscreen();
+      if (sh.requestFullscreen) sh.requestFullscreen().catch(() => sh.classList.toggle('fake-fs'));
+      else sh.classList.toggle('fake-fs');
+    };
+
+    function openLiveLayoutsModal() {
+      L.openManager({
+        source: 'live',
+        title: 'Saved Chart Layouts (IndexedDB)',
+        getSnapshot: () => ({
+          source: 'live',
+          chartMode: $('source').value === 'tv' ? 'tv' : 'lw',
+          layoutCount: 1,
+          activePane: 0,
+          panes: [{
+            sym: curSym,
+            tf: $('tf').value,
+            visibleRange: lw ? lw.timeScale().getVisibleLogicalRange() : null,
+          }],
+          drawings: JSON.parse(JSON.stringify(liveDrawings)),
+          toolbarPrefs: { favTool: liveFavs.slice() },
+        }),
+        onLoad: (rec) => {
+          const p0 = (rec.panes && rec.panes[0]) || {};
+          if (p0.sym && E.SYMBOLS[p0.sym]) curSym = p0.sym;
+          if (p0.tf && E.TF[p0.tf]) $('tf').value = p0.tf;
+          if (rec.chartMode === 'tv' || rec.chartMode === 'lw') $('source').value = rec.chartMode === 'tv' ? 'tv' : 'api';
+          if (rec.drawings) { liveDrawings = JSON.parse(JSON.stringify(rec.drawings)); store.set('fxw_live_draws_v3', JSON.stringify(liveDrawings)); }
+          if (rec.toolbarPrefs?.favTool?.length) liveFavs = rec.toolbarPrefs.favTool;
+          highlightSymBtn();
+          showPage('charts');
+          chartsLoadedOnce = true;
+          loadLiveChart();
+          if (p0.visibleRange) setTimeout(() => { try { lw?.timeScale()?.setVisibleLogicalRange(p0.visibleRange); drawLiveOverlay(); } catch (e) {} }, 900);
+        },
+      });
+    }
+    $('live-layouts-btn').onclick = openLiveLayoutsModal;
+
+    /* ---------- Setup & Supabase Auth Wiring ---------- */
+    $('env').value = store.get('env') || $('env').value;
+    $('proxy').value = store.get('proxy');
+    $('token').value = store.get('token');
+    $('save').onclick = () => {
+      store.set('token', $('token').value.trim());
+      store.set('env', $('env').value);
+      store.set('proxy', $('proxy').value.trim());
+      $('source').value = 'api';
+      showPage('charts');
+      chartsLoadedOnce = true;
+      loadLiveChart();
+    };
+    $('forget').onclick = () => {
+      store.del('token'); $('token').value = ''; $('source').value = 'tv';
+      if (chartsLoadedOnce) loadLiveChart();
+    };
+
+    const sb = window.FXWSupabase;
+    const cfg = sb.getConfig();
+    $('sburl').value = cfg.url;
+    $('sbkey').value = cfg.key;
+
+    function refreshCloudBadge() {
+      const chip = $('hdr-cloud');
+      const txt = $('hdr-cloud-txt');
+      if (sb.isAuthenticated()) {
+        chip.classList.add('connected');
+        txt.textContent = sb.userEmail() || 'Cloud Synced';
+      } else {
+        chip.classList.remove('connected');
+        txt.textContent = 'Local Mode';
+      }
+    }
+    refreshCloudBadge();
+
+    $('sbsave').onclick = () => { sb.saveConfig($('sburl').value, $('sbkey').value); $('sbmsg').textContent = 'Saved Supabase URL & anon key.'; $('sbmsg').className = 'msg ok'; };
+    $('sbin').onclick = async () => {
+      try {
+        await sb.signIn($('sbmail').value.trim(), $('sbpass').value, $('sburl').value, $('sbkey').value);
+        $('sbpass').value = ''; $('sbmsg').textContent = 'Signed in & cloud sync active ✓'; $('sbmsg').className = 'msg ok'; refreshCloudBadge();
+      } catch (e) { $('sbmsg').textContent = e.message; $('sbmsg').className = 'msg err'; }
+    };
+    $('sbup').onclick = async () => {
+      try {
+        await sb.signUp($('sbmail').value.trim(), $('sbpass').value, $('sburl').value, $('sbkey').value);
+        $('sbmsg').textContent = 'Account created! Confirm email if required, then sign in.'; $('sbmsg').className = 'msg ok'; refreshCloudBadge();
+      } catch (e) { $('sbmsg').textContent = e.message; $('sbmsg').className = 'msg err'; }
+    };
+    $('sbout').onclick = () => { sb.signOut(); $('sbmsg').textContent = 'Signed out.'; $('sbmsg').className = 'msg'; refreshCloudBadge(); };
+
+    /* ---------- Direct Hash Links & Refresh Persistence ---------- */
+    function handleHash(isPop) {
+      const h = location.hash.replace('#', '');
+      if (h === 'feed' || h === 'setup') showPage('setup', { skipHash: true, restoreScroll: isPop });
+      else if (h === 'academy') showPage('academy', { skipHash: true, restoreScroll: isPop });
+      else if (h === 'charts' || h === 'drawing-tools') {
+        showPage('charts', { skipHash: true, restoreScroll: isPop });
+        if (h === 'drawing-tools') {
+          if (!store.get('token')) { curSym = 'BITCOIN'; $('source').value = 'api'; highlightSymBtn(); }
+          chartsLoadedOnce = true; loadLiveChart();
+        }
+      } else if (h === 'layouts') {
+        showPage('home', { skipHash: true, keepScroll: true });
+        openLiveLayoutsModal();
+      } else if (h === 'books') {
+        showPage('home', { skipHash: true, keepScroll: true });
+        setTimeout(() => $('books')?.scrollIntoView({ behavior: 'smooth' }), 80);
+      } else {
+        showPage('home', { skipHash: true, restoreScroll: isPop });
+      }
+    }
+    window.addEventListener('popstate', () => handleHash(true));
+    handleHash(false);
+  </script>
+</body>
+</html>
