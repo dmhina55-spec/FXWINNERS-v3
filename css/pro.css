@@ -1,0 +1,843 @@
+/* ==========================================================================
+   FXWINNERS v3 — Pro Chart Terminal Stylesheet
+   Neon Blue (#00BFFF / #4DD9FF) on True Black (#000000)
+   STRICT: Zero animations or transitions on live candle chart panes/canvas.
+   ========================================================================== */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--fx-bg);
+  color: var(--fx-text);
+  font: 12.5px/1.4 var(--fx-font-body);
+  overflow: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--fx-bg);
+  position: relative;
+}
+
+#app.fake {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+}
+
+/* ---------------- Top Terminal Bar ---------------- */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  background: #02060c;
+  border-bottom: 1px solid var(--fx-border);
+  overflow-x: auto;
+  flex: none;
+  white-space: nowrap;
+  scrollbar-width: thin;
+  z-index: 30;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  min-height: 34px;
+  border-radius: var(--fx-r-xs);
+  text-decoration: none;
+  color: var(--fx-cyan);
+  font-family: var(--fx-font-display);
+  font-weight: 800;
+  font-style: italic;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  background: #030a14;
+  border: 1px solid var(--fx-border);
+  box-shadow: var(--fx-glow-sm);
+  flex: none;
+  transition: background var(--fx-flash-ms) ease, color var(--fx-flash-ms) ease, box-shadow var(--fx-flash-ms) ease;
+}
+
+.brand-link:hover {
+  background: var(--fx-neon);
+  color: #000000;
+  box-shadow: var(--fx-glow-btn-hover);
+}
+
+button, select, input, textarea, a.btn {
+  font: inherit;
+  color: var(--fx-text);
+  background: #050d1a;
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-r-xs);
+  padding: 4px 8px;
+  min-height: 32px;
+  font-size: 12px;
+  text-decoration: none;
+  flex: none;
+  transition: border-color var(--fx-flash-ms) ease, box-shadow var(--fx-flash-ms) ease, background var(--fx-flash-ms) ease, color var(--fx-flash-ms) ease;
+}
+
+button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #091a30;
+  border-color: var(--fx-border-strong);
+  box-shadow: var(--fx-glow-sm);
+  color: var(--fx-text-strong);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--fx-cyan);
+  box-shadow: var(--fx-glow-sm);
+}
+
+/* Active buttons: neon-blue fill with pure black text */
+button.on {
+  background: var(--fx-neon);
+  border-color: var(--fx-cyan);
+  color: #000000;
+  font-weight: 700;
+  box-shadow: var(--fx-glow-sm);
+}
+
+button.on:hover {
+  background: var(--fx-cyan);
+  color: #000000;
+  box-shadow: var(--fx-glow-btn-hover);
+}
+
+button.danger {
+  background: rgba(255, 84, 80, 0.14);
+  border-color: rgba(255, 84, 80, 0.55);
+  color: #ff9c9a;
+}
+
+button.danger:hover {
+  background: rgba(255, 84, 80, 0.28);
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(255, 84, 80, 0.35);
+}
+
+button.buy-btn {
+  background: var(--fx-up);
+  border-color: #5eead4;
+  color: #000000;
+  font-weight: 800;
+}
+
+button.sell-btn {
+  background: var(--fx-danger);
+  border-color: #ff8a87;
+  color: #000000;
+  font-weight: 800;
+}
+
+button.gold-btn {
+  background: rgba(245, 185, 66, 0.14);
+  border-color: rgba(245, 185, 66, 0.55);
+  color: #ffd97d;
+}
+
+button.gold-btn.on, button.gold-btn:hover {
+  background: rgba(245, 185, 66, 0.32);
+  color: #fff4cf;
+}
+
+#tfs {
+  display: inline-flex;
+  gap: 2px;
+}
+
+#tfs button {
+  padding: 4px 8px;
+  min-height: 30px;
+  font-family: var(--fx-font-mono);
+  font-size: 11.5px;
+  background: transparent;
+  border-color: transparent;
+  color: var(--fx-text-muted);
+}
+
+#tfs button:hover {
+  color: var(--fx-text-strong);
+  border-color: var(--fx-border-subtle);
+  background: rgba(0, 191, 255, 0.08);
+}
+
+#tfs button.on {
+  background: var(--fx-neon);
+  border-color: var(--fx-cyan);
+  color: #000000;
+}
+
+.sep {
+  width: 1px;
+  height: 20px;
+  background: var(--fx-border-subtle);
+  margin: 0 2px;
+  flex: none;
+}
+
+.source-pill {
+  font-family: var(--fx-font-mono);
+  font-size: 10.5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--fx-border);
+  background: #030b16;
+  color: var(--fx-cyan);
+  flex: none;
+}
+
+.source-pill.replay {
+  border-color: rgba(245, 185, 66, 0.72);
+  background: rgba(245, 185, 66, 0.16);
+  color: #ffd97d;
+}
+
+#msg {
+  color: var(--fx-text-muted);
+  font-family: var(--fx-font-mono);
+  font-size: 11px;
+  margin-left: auto;
+  padding: 0 6px;
+}
+
+/* ---------------- Main Workspace (Left Dock + Chart Grid) ---------------- */
+.workspace {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  position: relative;
+  background: var(--fx-bg);
+}
+
+/* Left Vertical TradingView-style Drawing Dock */
+#dock {
+  width: 46px;
+  flex: none;
+  background: #02060c;
+  border-right: 1px solid var(--fx-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 0 62px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  z-index: 22;
+}
+
+#dock::-webkit-scrollbar { display: none; }
+
+.dock-btn {
+  width: 34px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  border-radius: 7px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--fx-text);
+  position: relative;
+}
+
+.dock-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dock-btn:hover {
+  background: rgba(0, 191, 255, 0.12);
+  border-color: var(--fx-border);
+  color: var(--fx-cyan);
+  box-shadow: none;
+}
+
+.dock-btn.on {
+  background: var(--fx-neon);
+  border-color: var(--fx-cyan);
+  color: #000000;
+}
+
+.dock-btn.star-dock {
+  color: var(--fx-warn);
+}
+
+.dock-btn.star-dock:hover {
+  color: #ffd97d;
+}
+
+.dock-sep {
+  width: 24px;
+  height: 1px;
+  background: var(--fx-border-subtle);
+  margin: 3px 0;
+}
+
+.dock-color {
+  width: 28px;
+  height: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid var(--fx-border);
+  background: transparent;
+  cursor: pointer;
+}
+
+/* ---------------- Chart Grid + Floating Favourites Toolbar ---------------- */
+#grid-wrap {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--fx-bg);
+}
+
+/* Floating Favourite Drawing Tools Bar — stays inside chart container (visible in Fullscreen!) */
+#fav-bar {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 28;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 7px;
+  background: rgba(0, 6, 14, 0.90);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--fx-border-strong);
+  border-radius: 999px;
+  box-shadow: var(--fx-glow-sm), 0 10px 28px rgba(0, 0, 0, 0.85);
+  max-width: calc(100% - 24px);
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+#fav-bar::-webkit-scrollbar { display: none; }
+
+#fav-bar.hidden {
+  display: none;
+}
+
+#fav-bar .fav-label {
+  font-family: var(--fx-font-mono);
+  font-size: 11px;
+  color: var(--fx-warn);
+  padding: 0 4px 0 3px;
+  flex: none;
+}
+
+.fav-icon-btn {
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--fx-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.fav-icon-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fav-icon-btn:hover {
+  background: rgba(0, 191, 255, 0.14);
+  color: var(--fx-cyan);
+  border-color: var(--fx-border);
+  box-shadow: none;
+}
+
+.fav-icon-btn.on {
+  background: var(--fx-neon);
+  border-color: var(--fx-cyan);
+  color: #000000;
+}
+
+.fav-empty {
+  color: var(--fx-text-muted);
+  font-size: 11px;
+  padding: 0 6px;
+}
+
+#grid {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  min-height: 0;
+  background: rgba(0, 191, 255, 0.14);
+}
+
+/* STRICTLY ZERO ANIMATION on candle chart panes & canvases */
+.pane, .pane * {
+  animation: none !important;
+  transition: none !important;
+}
+
+.pane {
+  position: relative;
+  background: #000000;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  transform: none !important;
+}
+
+.pane.on {
+  box-shadow: inset 0 0 0 1px var(--fx-neon);
+}
+
+.pane-chart-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pane-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 6;
+  touch-action: none;
+  pointer-events: none;
+  cursor: crosshair;
+}
+
+.pane-overlay.interactive {
+  pointer-events: auto;
+}
+
+.pane-hud {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  z-index: 8;
+  pointer-events: none;
+  font-family: var(--fx-font-mono);
+  font-size: 10.5px;
+  color: var(--fx-text);
+  background: rgba(0, 0, 0, 0.62);
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 191, 255, 0.22);
+}
+
+.pane-hud strong {
+  color: var(--fx-cyan);
+}
+
+.pane-empty {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+  background: #000000;
+  color: var(--fx-text);
+}
+
+/* Selected drawing quick-style floating bar */
+#draw-style-bar {
+  display: none;
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 27;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: rgba(0, 6, 14, 0.94);
+  border: 1px solid var(--fx-border);
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+#draw-style-bar.on {
+  display: flex;
+}
+
+#draw-style-bar button, #draw-style-bar select {
+  min-height: 26px;
+  padding: 2px 7px;
+  font-size: 11px;
+}
+
+/* ---------------- Slim Bottom Bar Replay Control Panel ---------------- */
+#replay-bar {
+  display: none;
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 29;
+  background: rgba(0, 6, 14, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--fx-border-strong);
+  border-radius: 999px;
+  padding: 5px 10px;
+  gap: 4px;
+  align-items: center;
+  box-shadow: var(--fx-glow-sm), 0 14px 36px rgba(0, 0, 0, 0.92);
+  max-width: calc(100% - 20px);
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+#replay-bar::-webkit-scrollbar { display: none; }
+
+#replay-bar.on {
+  display: flex;
+}
+
+#replay-bar button {
+  min-height: 30px;
+  padding: 3px 8px;
+  font-size: 11px;
+  border-radius: 999px;
+}
+
+#replay-bar .rp-tag {
+  font-family: var(--fx-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(245, 185, 66, 0.2);
+  border: 1px solid rgba(245, 185, 66, 0.65);
+  color: #ffd97d;
+  flex: none;
+}
+
+#replay-bar .rp-time {
+  font-family: var(--fx-font-mono);
+  font-size: 10px;
+  color: var(--fx-text-muted);
+  padding: 0 4px;
+  flex: none;
+}
+
+/* Keep sticky Home compact and clear of Lightweight Charts watermark & time axis */
+.pro-home-btn {
+  bottom: max(38px, env(safe-area-inset-bottom));
+  left: max(10px, env(safe-area-inset-left));
+  min-height: 34px;
+  padding: 0 11px;
+  font-size: 11px;
+}
+
+/* ---------------- Overlay Drawer Panel ---------------- */
+#panel {
+  display: none;
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 58px;
+  max-height: calc(100% - 116px);
+  overflow-y: auto;
+  background: rgba(2, 8, 16, 0.97);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--fx-border-strong);
+  border-radius: var(--fx-r-lg);
+  padding: 14px 16px;
+  z-index: 40;
+  max-width: 1020px;
+  margin: 0 auto;
+  box-shadow: var(--fx-glow-md), 0 28px 80px rgba(0, 0, 0, 0.95);
+}
+
+#panel .panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--fx-border-subtle);
+}
+
+#panel .panel-title {
+  font-family: var(--fx-font-display);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--fx-text-strong);
+  text-shadow: var(--fx-text-glow-sm);
+}
+
+#panel .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 7px 0;
+  align-items: center;
+}
+
+#panel input[type=number] {
+  width: 105px;
+  font-family: var(--fx-font-mono);
+}
+
+/* ---------------- All TradingView Tools Picker Grid ---------------- */
+.tool-cat-title {
+  font-family: var(--fx-font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--fx-cyan);
+  margin: 12px 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--fx-border-subtle);
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 6px;
+}
+
+.tool-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 6px;
+  border-radius: 7px;
+  background: #040d1a;
+  border: 1px solid var(--fx-border-subtle);
+}
+
+.tool-item.active {
+  border-color: var(--fx-neon);
+  background: rgba(0, 191, 255, 0.16);
+}
+
+.tool-item .pick-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 2px 4px;
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 12px;
+  color: var(--fx-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tool-item .pick-btn:hover {
+  box-shadow: none;
+  color: #ffffff;
+}
+
+.tool-item .pick-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+.tool-item .star-btn {
+  padding: 2px 6px;
+  background: transparent;
+  border: none;
+  color: var(--fx-text-dim);
+  font-size: 15px;
+}
+
+.tool-item .star-btn:hover {
+  box-shadow: none;
+  color: var(--fx-warn);
+}
+
+.tool-item .star-btn.on {
+  color: var(--fx-warn);
+  background: transparent;
+  border: none;
+}
+
+/* ---------------- Paper Backtest Performance Tracker ---------------- */
+.bt-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.kpi-box {
+  background: #030912;
+  border: 1px solid var(--fx-border-subtle);
+  border-radius: 9px;
+  padding: 8px 10px;
+}
+
+.kpi-box .k-lbl {
+  font-family: var(--fx-font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fx-text-muted);
+}
+
+.kpi-box .k-val {
+  font-family: var(--fx-font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--fx-text-strong);
+  margin-top: 3px;
+}
+
+.kpi-box .k-val.pos { color: var(--fx-up); }
+.kpi-box .k-val.neg { color: var(--fx-danger); }
+.kpi-box .k-val.gold { color: var(--fx-warn); }
+.kpi-box .k-val.ice { color: var(--fx-cyan); }
+
+.eq-canvas-wrap {
+  background: #02060c;
+  border: 1px solid var(--fx-border-subtle);
+  border-radius: 10px;
+  padding: 5px;
+  margin: 6px 0;
+}
+
+#eq-cv {
+  width: 100%;
+  height: 120px;
+  display: block;
+}
+
+.bt-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--fx-border-subtle);
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.bt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--fx-font-mono);
+  font-size: 11px;
+}
+
+.bt-table th, .bt-table td {
+  padding: 6px 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--fx-border-subtle);
+  white-space: nowrap;
+}
+
+.bt-table th {
+  color: var(--fx-text-muted);
+  background: #030914;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.bt-table input[type=number] {
+  width: 84px;
+  min-height: 28px;
+  padding: 3px 5px;
+  font-size: 11px;
+  background: #000000;
+}
+
+.side-long { color: var(--fx-up); font-weight: 700; }
+.side-short { color: var(--fx-danger); font-weight: 700; }
+
+.rrr-badge {
+  font-family: var(--fx-font-mono);
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(245, 185, 66, 0.14);
+  border: 1px solid rgba(245, 185, 66, 0.48);
+  color: #ffd97d;
+}
+
+@media (max-width: 720px) {
+  #panel {
+    left: 6px;
+    right: 6px;
+    bottom: 54px;
+    max-height: 78%;
+  }
+  #dock {
+    width: 40px;
+  }
+  .dock-btn {
+    width: 32px;
+    height: 32px;
+  }
+  #fav-bar {
+    top: 6px;
+  }
+  .pane-hud {
+    top: 48px;
+    left: 6px;
+    max-width: calc(100% - 76px);
+    font-size: 9.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

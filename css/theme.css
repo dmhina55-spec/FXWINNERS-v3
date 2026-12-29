@@ -1,0 +1,260 @@
+/* ==========================================================================
+   FXWINNERS v3 — Central Neon Blue on True Black Design Tokens
+   Single source of truth imported by BOTH index.html and pro.html
+   ========================================================================== */
+
+:root {
+  /* Core true black surfaces */
+  --fx-bg: #000000;
+  --fx-surface: #03070e;
+  --fx-surface-2: #050c17;
+  --fx-surface-elev: #071222;
+  --fx-surface-glass: rgba(2, 8, 16, 0.88);
+  --fx-surface-glass-strong: rgba(0, 4, 10, 0.95);
+
+  /* Brand neon blue palette */
+  --fx-neon: #00BFFF;
+  --fx-neon-rgb: 0, 191, 255;
+  --fx-cyan: #4DD9FF;
+  --fx-cyan-rgb: 77, 217, 255;
+  --fx-text: #CFEFFF;
+  --fx-text-strong: #EAF8FF;
+  --fx-text-muted: #6FA3BF;
+  --fx-text-dim: #4B748C;
+
+  /* Semantic colours (preserved as requested) */
+  --fx-up: #22d3a6;
+  --fx-up-soft: rgba(34, 211, 166, 0.14);
+  --fx-danger: #ff5450;
+  --fx-danger-soft: rgba(255, 84, 80, 0.14);
+  --fx-warn: #f5b942;
+  --fx-warn-soft: rgba(245, 185, 66, 0.15);
+
+  /* Borders */
+  --fx-border-subtle: rgba(0, 191, 255, 0.18);
+  --fx-border: rgba(0, 191, 255, 0.34);
+  --fx-border-strong: rgba(77, 217, 255, 0.72);
+
+  /* Controlled glow strengths */
+  --fx-glow-sm: 0 0 10px rgba(0, 191, 255, 0.22);
+  --fx-glow-md: 0 0 18px rgba(0, 191, 255, 0.36), 0 0 4px rgba(77, 217, 255, 0.28);
+  --fx-glow-lg: 0 0 28px rgba(0, 191, 255, 0.52), 0 0 10px rgba(77, 217, 255, 0.42);
+  --fx-glow-btn-hover: 0 0 22px rgba(0, 191, 255, 0.62), 0 0 8px rgba(77, 217, 255, 0.52);
+  --fx-text-glow-sm: 0 0 10px rgba(0, 191, 255, 0.42);
+  --fx-text-glow-lg: 0 0 18px rgba(0, 191, 255, 0.55), 0 0 38px rgba(0, 191, 255, 0.26);
+
+  /* Animation durations */
+  --fx-flash-ms: 120ms;
+  --fx-fast-ms: 180ms;
+  --fx-med-ms: 320ms;
+  --fx-reveal-ms: 560ms;
+  --fx-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Radii */
+  --fx-r-xs: 6px;
+  --fx-r-sm: 10px;
+  --fx-r-md: 14px;
+  --fx-r-lg: 18px;
+  --fx-r-xl: 24px;
+
+  /* Typography */
+  --fx-font-display: 'Chakra Petch', 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --fx-font-body: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fx-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* Legacy alias mappings so existing styles harmonize automatically */
+  --bg-void: var(--fx-bg);
+  --bg-base: var(--fx-surface);
+  --bg-elevated: var(--fx-surface-2);
+  --bg-panel: var(--fx-surface-elev);
+  --bg-glass: var(--fx-surface-glass);
+  --bg-glass-strong: var(--fx-surface-glass-strong);
+  --line-subtle: var(--fx-border-subtle);
+  --line-default: var(--fx-border);
+  --line-strong: var(--fx-border-strong);
+  --txt-primary: var(--fx-text-strong);
+  --txt-secondary: var(--fx-text);
+  --txt-muted: var(--fx-text-muted);
+  --ice: var(--fx-neon);
+  --ice-bright: var(--fx-cyan);
+  --ice-soft: rgba(0, 191, 255, 0.14);
+  --fire: var(--fx-neon);
+  --fire-hot: var(--fx-cyan);
+  --fire-soft: rgba(0, 191, 255, 0.14);
+  --gold: var(--fx-warn);
+  --gold-bright: #ffd97d;
+  --gold-soft: var(--fx-warn-soft);
+  --up: var(--fx-up);
+  --up-soft: var(--fx-up-soft);
+  --dn: var(--fx-danger);
+  --dn-soft: var(--fx-danger-soft);
+  --font-display: var(--fx-font-display);
+  --font-body: var(--fx-font-body);
+  --font-mono: var(--fx-font-mono);
+
+  /* Scroll progress */
+  --scroll-p: 0;
+  --scroll-dir: 1;
+}
+
+/* Global focus glow */
+:focus-visible {
+  outline: 2px solid var(--fx-cyan);
+  outline-offset: 2px;
+  box-shadow: var(--fx-glow-sm);
+}
+
+/* Accessible skip / reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fx-flash-ms: 0ms;
+    --fx-fast-ms: 0ms;
+    --fx-med-ms: 0ms;
+    --fx-reveal-ms: 0ms;
+  }
+}
+
+/* Shared Sticky Home Button (on every screen) */
+.sticky-home-btn {
+  position: fixed;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  left: max(14px, env(safe-area-inset-left));
+  z-index: 260;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: rgba(0, 8, 18, 0.92);
+  color: var(--fx-cyan);
+  border: 1px solid var(--fx-border-strong);
+  box-shadow: var(--fx-glow-sm), 0 8px 24px rgba(0, 0, 0, 0.85);
+  font-family: var(--fx-font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--fx-flash-ms) ease, color var(--fx-flash-ms) ease, box-shadow var(--fx-flash-ms) ease, transform var(--fx-fast-ms) var(--fx-ease);
+}
+
+.sticky-home-btn:hover,
+.sticky-home-btn:focus-visible {
+  background: var(--fx-neon);
+  color: #000000;
+  box-shadow: var(--fx-glow-btn-hover);
+  transform: translateY(-2px);
+}
+
+.sticky-home-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Shared Saved Layouts Manager Modal (accessible from Homepage, Live Chart, Pro Chart) */
+.fxw-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 420;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.fxw-modal {
+  width: min(820px, 100%);
+  max-height: min(86vh, 760px);
+  overflow-y: auto;
+  background: #020812;
+  border: 1px solid var(--fx-border-strong);
+  border-radius: var(--fx-r-lg);
+  box-shadow: var(--fx-glow-md), 0 28px 80px rgba(0, 0, 0, 0.95);
+  padding: 18px 20px;
+  color: var(--fx-text);
+  font-family: var(--fx-font-body);
+}
+
+.fxw-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--fx-border-subtle);
+}
+
+.fxw-modal-head h3 {
+  margin: 0;
+  font-family: var(--fx-font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--fx-text-strong);
+  text-shadow: var(--fx-text-glow-sm);
+}
+
+.fxw-layout-form {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr auto;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 640px) {
+  .fxw-layout-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fxw-layout-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #040c18;
+  border: 1px solid var(--fx-border-subtle);
+  border-radius: var(--fx-r-sm);
+  transition: border-color var(--fx-flash-ms) ease, box-shadow var(--fx-flash-ms) ease;
+}
+
+.fxw-layout-item:hover {
+  border-color: var(--fx-border);
+  box-shadow: var(--fx-glow-sm);
+}
+
+.fxw-layout-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-top: 4px;
+  font-family: var(--fx-font-mono);
+  font-size: 11px;
+  color: var(--fx-text-muted);
+}
+
+.fxw-layout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+@media (max-width: 640px) {
+  .fxw-layout-item {
+    grid-template-columns: 1fr;
+  }
+  .fxw-layout-actions button {
+    min-height: 40px;
+  }
+}
